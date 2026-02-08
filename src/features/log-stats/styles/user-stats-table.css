@@ -1,0 +1,82 @@
+.user-stats-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  margin-bottom: 24px;
+}
+
+.user-stats-card :global(.ant-card-body) {
+  padding: 24px;
+}
+
+.stats-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 24px 0;
+}
+
+.user-stats-table {
+  font-size: 13px;
+}
+
+.user-stats-table :global(.ant-table) {
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.user-stats-table :global(.ant-table-thead > tr > th) {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border-bottom: 2px solid #e5e7eb;
+  font-weight: 600;
+}
+
+.user-stats-table :global(.ant-table-tbody > tr) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-stats-table :global(.ant-table-tbody > tr:hover > td) {
+  background-color: #f9fafb;
+}
+
+.user-stats-table :global(.ant-table-tbody > tr > td) {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px;
+}
+
+.user-id-text {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1e40af;
+  background-color: rgba(30, 64, 175, 0.08);
+  padding: 4px 8px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.occurrence-badge {
+  background-color: #3b82f6;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+/* Pagination styling */
+.user-stats-table :global(.ant-pagination) {
+  margin-top: 16px;
+}
+
+.user-stats-table :global(.ant-pagination-item-active) {
+  border-color: #3b82f6;
+  background-color: #3b82f6;
+}
+
+.user-stats-table :global(.ant-pagination-item-active a) {
+  color: white;
+}

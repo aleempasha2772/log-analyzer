@@ -1,0 +1,67 @@
+.chat-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-input-wrapper {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.chat-textarea {
+  flex: 1;
+}
+
+.chat-textarea :global(.ant-input) {
+  background-color: #ffffff;
+  border-color: #d1d5db;
+  color: #1f2937;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.chat-textarea :global(.ant-input:focus) {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.chat-textarea :global(.ant-input::placeholder) {
+  color: #9ca3af;
+}
+
+.chat-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.send-btn {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+.send-btn:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.send-btn:disabled {
+  background-color: #d1d5db;
+  border-color: #d1d5db;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  color: #6b7280;
+  border-color: #d1d5db;
+}
+
+.clear-btn:hover {
+  color: #1f2937;
+  border-color: #9ca3af;
+}

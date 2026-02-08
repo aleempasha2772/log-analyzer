@@ -1,0 +1,34 @@
+import { create } from 'zustand';
+const useUIStore = create((set) => ({
+    isDarkMode: true,
+    setDarkMode: (dark) => set({ isDarkMode: dark }),
+    activeTab: 'trace',
+    setActiveTab: (tab) => set({ activeTab: tab }),
+    isFileUploadModalVisible: false,
+    setFileUploadModalVisible: (visible) => set({ isFileUploadModalVisible: visible }),
+    isLogDetailPanelVisible: false,
+    setLogDetailPanelVisible: (visible) => set({ isLogDetailPanelVisible: visible }),
+    isSidebarCollapsed: false,
+    setSidebarCollapsed: (collapsed) => set({ isSidebarCollapsed: collapsed }),
+    logsPerPage: 100,
+    setLogsPerPage: (count) => set({ logsPerPage: count }),
+    selectedLogId: null,
+    setSelectedLogId: (id) => set({ selectedLogId: id }),
+    notifications: [],
+    addNotification: (message, type) => set((state) => ({
+        notifications: [
+            ...state.notifications,
+            {
+                id: `${Date.now()}-${Math.random()}`,
+                message,
+                type,
+            },
+        ],
+    })),
+    removeNotification: (id) => set((state) => ({
+        notifications: state.notifications.filter((n) => n.id !== id),
+    })),
+    clearNotifications: () => set({ notifications: [] }),
+}));
+export default useUIStore;
+//# sourceMappingURL=uiStore.js.map

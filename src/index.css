@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+body {
+  @apply bg-white text-gray-900 font-sans;
+}
+
+/* Monospace for log content */
+.log-content {
+  @apply font-mono text-sm;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded hover:bg-gray-400;
+}
+
+/* Ant Design theme overrides */
+.ant-table {
+  @apply bg-white;
+}
+
+.ant-table-thead > tr > th {
+  @apply bg-gray-50 border-gray-200;
+}
+
+.ant-table-tbody > tr > td {
+  @apply border-gray-200;
+}
+
+.ant-input,
+.ant-select-selector,
+.ant-picker {
+  @apply bg-white border-gray-300 text-gray-900;
+}
+
+.ant-input::placeholder {
+  @apply text-gray-400;
+}
+
+.ant-dropdown,
+.ant-dropdown-menu {
+  @apply bg-white border-gray-200;
+}
+
+.ant-dropdown-menu-item {
+  @apply text-gray-900 hover:bg-gray-100;
+}
+
+.ant-card {
+  @apply bg-white border-gray-200;
+}
+
+.ant-modal-content {
+  @apply bg-white;
+}
+
+.ant-modal-header {
+  @apply border-gray-200;
+}
+
+.ant-progress-text {
+  @apply text-gray-700;
+}
